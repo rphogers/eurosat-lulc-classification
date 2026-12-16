@@ -1,0 +1,14 @@
+# Virtual environments & Python cache
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Datasets & large model weights (downloaded/generated locally)
+data/
+models/*.pth
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
